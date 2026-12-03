@@ -6,7 +6,10 @@
 * scope `getPageContext()` in `+onCreateApp` and the render hooks to their synchronous code (vikejs/vike[#3759](https://github.com/vikejs/vike-vue/issues/3759)) ([#242](https://github.com/vikejs/vike-vue/issues/242)) ([69241ac](https://github.com/vikejs/vike-vue/commit/69241accd9477f8b32b65cc8c463069f52b1c560))
 
 
-### BREAKING CHANGES
+### MINOR BREAKING CHANGES
+
+> [!NOTE]
+> We recommend ignoring `MINOR BREAKING CHANGES` unless this version breaks your app, see [Vike Versioning](https://vike.dev/versioning).
 
 * Update Vike to `0.4.271` or above.
 
