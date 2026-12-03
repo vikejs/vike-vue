@@ -1,3 +1,17 @@
+## [0.9.17](https://github.com/vikejs/vike-vue/compare/vike-vue@0.9.16...vike-vue@0.9.17) (2026-12-03)
+
+
+### Bug Fixes
+
+* scope `getPageContext()` in `+onCreateApp` and the render hooks to their synchronous code (vikejs/vike[#3759](https://github.com/vikejs/vike-vue/issues/3759)) ([#242](https://github.com/vikejs/vike-vue/issues/242)) ([69241ac](https://github.com/vikejs/vike-vue/commit/69241accd9477f8b32b65cc8c463069f52b1c560))
+
+
+### BREAKING CHANGES
+
+* Update Vike to `0.4.271` or above.
+
+
+
 ## [0.9.16](https://github.com/vikejs/vike-vue/compare/vike-vue@0.9.15...vike-vue@0.9.16) (2026-10-19)
 
 
