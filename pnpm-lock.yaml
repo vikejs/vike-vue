@@ -53,8 +53,8 @@ importers:
         specifier: ^0.26.2
         version: 0.26.2(rollup@4.50.2)(vite@7.1.5(@types/node@22.3.0))
       vike:
-        specifier: ^0.4.271
-        version: 0.4.271(srvx@1.0.8)(vite@7.1.5)
+        specifier: ^0.5.0
+        version: 0.5.0(srvx@1.0.8)(vite@7.1.5)
       vike-vue:
         specifier: link:../../packages/vike-vue
         version: link:../../packages/vike-vue
@@ -80,8 +80,8 @@ importers:
         specifier: ^6.0.1
         version: 6.0.1(vite@7.1.5)(vue@3.5.13(typescript@5.9.2))
       vike:
-        specifier: ^0.4.271
-        version: 0.4.271(srvx@1.0.8)(vite@7.1.5)
+        specifier: ^0.5.0
+        version: 0.5.0(srvx@1.0.8)(vite@7.1.5)
       vike-vue:
         specifier: link:../../packages/vike-vue
         version: link:../../packages/vike-vue
@@ -104,8 +104,8 @@ importers:
         specifier: ^4.7.1
         version: 4.7.1(pinia@3.0.1(typescript@5.9.2)(vue@3.5.13(typescript@5.9.2)))
       vike:
-        specifier: ^0.4.271
-        version: 0.4.271(srvx@1.0.8)(vite@7.1.5)
+        specifier: ^0.5.0
+        version: 0.5.0(srvx@1.0.8)(vite@7.1.5)
       vike-vue:
         specifier: link:../../packages/vike-vue
         version: link:../../packages/vike-vue
@@ -144,8 +144,8 @@ importers:
         specifier: ^5.9.2
         version: 5.9.2
       vike:
-        specifier: ^0.4.271
-        version: 0.4.271(srvx@1.0.8)(vite@7.1.5)
+        specifier: ^0.5.0
+        version: 0.5.0(srvx@1.0.8)(vite@7.1.5)
       vike-vue:
         specifier: link:../../packages/vike-vue
         version: link:../../packages/vike-vue
@@ -187,8 +187,8 @@ importers:
         specifier: ^5.9.2
         version: 5.9.2
       vike:
-        specifier: ^0.4.271
-        version: 0.4.271(srvx@1.0.8)(vite@7.1.5)
+        specifier: ^0.5.0
+        version: 0.5.0(srvx@1.0.8)(vite@7.1.5)
       vite:
         specifier: ^7.1.5
         version: 7.1.5(@types/node@22.3.0)
@@ -214,8 +214,8 @@ importers:
         specifier: ^5.9.2
         version: 5.9.2
       vike:
-        specifier: ^0.4.271
-        version: 0.4.271(srvx@1.0.8)(vite@7.1.5)
+        specifier: ^0.5.0
+        version: 0.5.0(srvx@1.0.8)(vite@7.1.5)
       vike-vue:
         specifier: link:../vike-vue
         version: link:../vike-vue
@@ -241,8 +241,8 @@ importers:
         specifier: ^5.9.2
         version: 5.9.2
       vike:
-        specifier: ^0.4.271
-        version: 0.4.271(srvx@1.0.8)(vite@7.1.5)
+        specifier: ^0.5.0
+        version: 0.5.0(srvx@1.0.8)(vite@7.1.5)
       vike-vue:
         specifier: link:../vike-vue
         version: link:../vike-vue
@@ -2286,8 +2286,8 @@ packages:
     resolution: {integrity: sha512-c1Q0mCiPlgdTVVVIJIrBuxNicYE+t/7oKeI9MWLj3fh/uq2Pxh/3eeWbVZ4OcGW1TUf53At0njHw5SMdA3tmMg==}
     engines: {node: '>= 0.10'}
 
-  vike@0.4.271:
-    resolution: {integrity: sha512-ZT/jUs8S7JLFdSUln2Qy3tEwn7N2sgULH75HQCBmf9AtiOrTTOf1ZyMNogHNXKpCiphcpQPEOZQYjzYqpaNOUw==}
+  vike@0.5.0:
+    resolution: {integrity: sha512-cWRQkivJJER2qmOn3Pr6cRSNYjHObPQE6ciR3vIKjqnXtckdouPO8K1P0abY7BhsuCbePVBq6TJpzTNwkXo5FQ==}
     engines: {node: '>=20.19.0'}
     hasBin: true
     peerDependencies:
@@ -4300,7 +4300,7 @@ snapshots:
 
   validator@13.12.0: {}
 
-  vike@0.4.271(srvx@1.0.8)(vite@7.1.5):
+  vike@0.5.0(srvx@1.0.8)(vite@7.1.5):
     dependencies:
       '@babel/core': 7.28.5
       '@babel/types': 7.28.5
