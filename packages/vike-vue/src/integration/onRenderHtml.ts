@@ -52,6 +52,7 @@ const onRenderHtml: OnRenderHtmlAsync = async (
     <html${dangerouslySkipEscape(htmlAttributesString)}>
       <head>
         <meta charset="UTF-8" />
+        __VIKE_ASSETS_BEGIN__
         ${headHtmlBegin}
         ${headHtml}
         ${headHtmlEnd}
@@ -60,6 +61,7 @@ const onRenderHtml: OnRenderHtmlAsync = async (
         ${bodyHtmlBegin}
         <div${dangerouslySkipEscape(rootAttributesString)}>${pageHtmlStringOrStream}</div>
         ${bodyHtmlEnd}
+        __VIKE_ASSETS_END__
       </body>
     </html>`
 

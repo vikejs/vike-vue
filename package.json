@@ -25,6 +25,7 @@
   },
   "pnpm": {
     "overrides": {
+      "vike": "0.4.271-commit-c29a7cc",
       "vike-vue": "link:./packages/vike-vue/",
       "vike-vue-pinia": "link:./packages/vike-vue-pinia/",
       "vike-vue-query": "link:./packages/vike-vue-query/"
