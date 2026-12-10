@@ -17,8 +17,8 @@ importers:
         specifier: ^1.7.0
         version: 1.8.3
       '@brillout/release-me':
-        specifier: ^0.5.12
-        version: 0.5.12(conventional-commits-filter@5.0.0)
+        specifier: ^0.5.13
+        version: 0.5.13(conventional-commits-filter@5.0.0)
       '@brillout/test-e2e':
         specifier: ^0.6.20
         version: 0.6.20
@@ -410,14 +410,11 @@ packages:
   '@brillout/picocolors@1.0.28':
     resolution: {integrity: sha512-FBsirUdUlmjmeUlEuqfnUoKAZUt+d0VfMVBYUsFQrDFEV9Rm/QDyG69PSQtQbI6SZQNiZuAWuyhE5USflzx6iQ==}
 
-  '@brillout/picocolors@1.0.30':
-    resolution: {integrity: sha512-xJjdgyN1H0qh2nB2xlzazIipiDixuUd9oD5msh/Qv5bXJG9j8MSD/m4lREt6Z10ej6FF31b8vB4tdT7lDUbiyA==}
-
   '@brillout/picocolors@1.0.31':
     resolution: {integrity: sha512-xFCPBefU/AevF8XkwXSd/jIHA0fWw+mZ/gd5x2WOc5ysG7keHnU8m0gwY2Bvq5lvTyjwT4tiyow6fnMoYdmSqw==}
 
-  '@brillout/release-me@0.5.12':
-    resolution: {integrity: sha512-7KOyQ+55xiFG2rtuyA52ZKBamG3D+dGVYPO5soddKJT57AAN3WcNQsstzuUYLu3Ia/EGSRlCdrTt4Pz5JsWUgQ==}
+  '@brillout/release-me@0.5.13':
+    resolution: {integrity: sha512-dwBlftzq7vOEGFh2cEbQ8FSHQGD055ViIFZYUa5as6MFR5oJjT9HuIY1uP1f4jPcorCVAvOhR91kpTJ7mUcAtg==}
     hasBin: true
 
   '@brillout/test-e2e@0.6.20':
@@ -2096,11 +2093,6 @@ packages:
     engines: {node: '>=10'}
     hasBin: true
 
-  semver@7.6.3:
-    resolution: {integrity: sha512-oVekP1cKtI+CTDvHWYFUcMtsK/00wmAEfyqKfNdARm8u1wNVhSgaX7A8d4UuIlUI5e84iEwOhs7ZPYRmzU9U6A==}
-    engines: {node: '>=10'}
-    hasBin: true
-
   semver@7.8.6:
     resolution: {integrity: sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==}
     engines: {node: '>=10'}
@@ -2594,18 +2586,16 @@ snapshots:
 
   '@brillout/picocolors@1.0.28': {}
 
-  '@brillout/picocolors@1.0.30': {}
-
   '@brillout/picocolors@1.0.31': {}
 
-  '@brillout/release-me@0.5.12(conventional-commits-filter@5.0.0)':
+  '@brillout/release-me@0.5.13(conventional-commits-filter@5.0.0)':
     dependencies:
-      '@brillout/picocolors': 1.0.30
+      '@brillout/picocolors': 1.0.31
       commander: 11.1.0
       conventional-changelog: 7.0.2(conventional-commits-filter@5.0.0)
       conventional-changelog-angular: 8.0.0
       execa: 5.1.1
-      semver: 7.6.3
+      semver: 7.8.6
     transitivePeerDependencies:
       - conventional-commits-filter
 
@@ -2636,7 +2626,7 @@ snapshots:
 
   '@conventional-changelog/git-client@2.3.0(conventional-commits-filter@5.0.0)(conventional-commits-parser@6.1.0)':
     dependencies:
-      semver: 7.6.3
+      semver: 7.8.6
     optionalDependencies:
       conventional-commits-filter: 5.0.0
       conventional-commits-parser: 6.1.0
@@ -3509,7 +3499,7 @@ snapshots:
       conventional-commits-filter: 5.0.0
       handlebars: 4.7.8
       meow: 13.2.0
-      semver: 7.6.3
+      semver: 7.8.6
 
   conventional-changelog@7.0.2(conventional-commits-filter@5.0.0):
     dependencies:
@@ -3933,7 +3923,7 @@ snapshots:
   normalize-package-data@7.0.0:
     dependencies:
       hosted-git-info: 8.1.0
-      semver: 7.6.3
+      semver: 7.8.6
       validate-npm-package-license: 3.0.4
 
   normalize-path@3.0.0: {}
@@ -4136,8 +4126,6 @@ snapshots:
   semver@7.5.4:
     dependencies:
       lru-cache: 6.0.0
-
-  semver@7.6.3: {}
 
   semver@7.8.6: {}
 
@@ -4398,7 +4386,7 @@ snapshots:
     dependencies:
       '@volar/typescript': 1.11.1
       '@vue/language-core': 1.8.27(typescript@5.9.2)
-      semver: 7.6.3
+      semver: 7.8.6
       typescript: 5.9.2
 
   vue-tsc@3.0.7(typescript@5.9.2):
